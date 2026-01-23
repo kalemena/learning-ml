@@ -84,4 +84,28 @@ python patch_template.py ~/models/qwen35-122b/Qwen3.5-122B-A10B-UD-IQ2_XXS.gguf
 deactivate
 ```
 
+## Bench
+
+### unsloth/Qwen3.5-122B-A10B-GGUF Qwen3.5-122B-A10B-UD-IQ2_XXS.gguf 
+
+```bash
+# Test 1
+
+llama-bench -m ~/models/qwen35-122b/Qwen3.5-122B-A10B-UD-IQ2_XXS.gguf -ngl 99 -fa 1 -p 512,2048 -n 128
+...
+| model                          |       size |     params | backend    | threads |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --: | --------------: | -------------------: |
+| qwen35moe 122B.A10B IQ2_XXS - 2.0625 bpw |  34.11 GiB |   122.11 B | BLAS,MTL   |      10 |   1 |           pp512 |        265.16 ± 2.90 |
+| qwen35moe 122B.A10B IQ2_XXS - 2.0625 bpw |  34.11 GiB |   122.11 B | BLAS,MTL   |      10 |   1 |          pp2048 |        262.76 ± 0.38 |
+| qwen35moe 122B.A10B IQ2_XXS - 2.0625 bpw |  34.11 GiB |   122.11 B | BLAS,MTL   |      10 |   1 |           tg128 |         29.36 ± 0.31 |
+
+# Test 2
+
+llama-bench -m ~/models/qwen35-122b/Qwen3.5-122B-A10B-UD-IQ2_XXS.gguf -ngl 99 -fa 1 -n 512 -r 5
+| model                          |       size |     params | backend    | threads |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --: | --------------: | -------------------: |
+| qwen35moe 122B.A10B IQ2_XXS - 2.0625 bpw |  34.11 GiB |   122.11 B | BLAS,MTL   |      10 |   1 |           pp512 |        261.62 ± 2.29 |
+| qwen35moe 122B.A10B IQ2_XXS - 2.0625 bpw |  34.11 GiB |   122.11 B | BLAS,MTL   |      10 |   1 |           tg512 |         29.53 ± 0.12 |
+```
+
 
