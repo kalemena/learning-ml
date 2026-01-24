@@ -109,3 +109,31 @@ llama-bench -m ~/models/qwen35-122b/Qwen3.5-122B-A10B-UD-IQ2_XXS.gguf -ngl 99 -f
 ```
 
 
+## Run Server
+
+### Qwen 3 coder next
+
+```bash
+llama-server \
+  -m ~/models/qwen3-coder-30b-a3b-instruct-q8_0.gguf \
+  --alias "qwen3-coder-30b" \
+  --port 8000 \
+  --ctx-size 32000 \
+  -ngl 99 \
+  --flash-attn on \
+  --cache-type-k q8_0 --cache-type-v q8_0 \
+  --batch-size 1024 --ubatch-size 256 \
+  --threads 8
+```
+
+### Qwen 3.5 - 122B
+
+```bash
+llama-server \
+  -m ~/models/qwen35-122b/Qwen3.5-122B-A10B-UD-IQ2_XXS.gguf \
+  -ngl 99 -fa on -c 32768 -np 1 \
+  --cache-type-k q8_0 --cache-type-v q8_0 \
+  --jinja --alias local-model \
+  --host 127.0.0.1 --port 8080
+```
+
