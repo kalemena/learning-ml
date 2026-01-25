@@ -137,3 +137,45 @@ llama-server \
   --host 127.0.0.1 --port 8080
 ```
 
+### Qwen 3.6 - 35B
+
+```bash
+llama-server \
+  -m ~/models/qwen36-35b/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf \
+  -ngl 99 -fa on -c 131072 -np 1 -ub 1024 \
+  --cache-type-k q8_0 --cache-type-v q8_0 \
+  --jinja --alias local-model \
+  --host 127.0.0.1 --port 8080
+```
+
+### Qwen 4 - 35B
+
+https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+
+```bash
+llama-server \
+  -m ~/models/qwen4-35b/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf \
+  --ple ~/models/qwen4-35b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file \
+  -lzm on \
+  -ngl 99 -fa on -c 131072 -np 1 -ub 1024 \
+  --cache-type-k q8_0 --cache-type-v q8_0 \
+  --jinja --alias local-model \
+  --host 127.0.0.1 --port 8080
+```
+
+### Muse Glimmer 1.5
+
+https://huggingface.co/unsloth/Muse-Glimmer-30B-GGUF
+
+```bash
+llama-server \
+  -m ~/models/muse-glimmer-30b/Muse-Glimmer-30B-UD-Q4_K_XL.gguf \
+  -ngl 99 -fa on -c 131072 -np 1 -ub 1024 \
+  --cache-type-k q8_0 --cache-type-v q8_0 \
+  --temp 1.0 \
+  --top-p 0.95 \
+  --top-k 64 \
+  --jinja --alias local-model \
+  --host 127.0.0.1 --port 8080
+```
+
