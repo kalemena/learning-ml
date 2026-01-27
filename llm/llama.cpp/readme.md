@@ -179,3 +179,22 @@ llama-server \
   --host 127.0.0.1 --port 8080
 ```
 
+## Test
+
+```bash
+# True reasoning:
+
+curl -s http://127.0.0.1:8080/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{"messages":[{"role":"user","content":"A bat and a ball cost $1.10 total. The bat costs $1 more than the ball. What does the ball cost? Then explain why most people get it wrong."}],"max_tokens":3000,"temperature":0}' \
+  | jq -r '.choices[0].finish_reason, "--- THINKING ---", .choices[0].message.reasoning_content, "--- ANSWER ---", .choices[0].message.content, "--- SPEED ---", .timings.predicted_per_second, .timings.predicted_n'
+
+...
+The ball costs **5 cents**.
+...
+--- SPEED ---
+28.337791876846655
+1471
+
+```
+
