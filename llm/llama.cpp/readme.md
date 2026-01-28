@@ -198,3 +198,20 @@ The ball costs **5 cents**.
 
 ```
 
+
+## Claude usage
+
+```bash
+export ANTHROPIC_BASE_URL=http://127.0.0.1:8080
+export ANTHROPIC_AUTH_TOKEN=local
+export ANTHROPIC_MODEL=local-model
+export CLAUDE_CODE_MAX_CONTEXT_TOKENS=131072
+claude
+```
+
+Memory Settings (tokens = 2x memory):
+- 32768
+- 65536
+- 131072
+
+
