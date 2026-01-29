@@ -109,6 +109,13 @@ llama-bench -m ~/models/qwen35-122b/Qwen3.5-122B-A10B-UD-IQ2_XXS.gguf -ngl 99 -f
 ```
 
 
+### unsloth/Muse-Glimmer-30B-GGUF
+
+```bash
+llama-bench -m ~/models/muse-glimmer-30b/Muse-Glimmer-30B-UD-Q4_K_XL.gguf -ngl 99 -fa 1 -p 512,2048 -n 128
+...
+```
+
 ## Run Server
 
 ### Qwen 3 coder next
