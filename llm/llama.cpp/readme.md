@@ -142,6 +142,15 @@ llama-server \
   --cache-type-k q8_0 --cache-type-v q8_0 \
   --jinja --alias local-model \
   --host 127.0.0.1 --port 8080
+
+# Patched
+llama-server \
+  -m ~/models/qwen35-122b/Qwen3.5-122B-A10B-UD-IQ2_XXS.gguf \
+  -ngl 99 -fa on -c 65536 -np 1 \
+  --cache-type-k q8_0 --cache-type-v q8_0 \
+  --jinja --chat-template-file ~/models/qwen35-122b/template-patched.jinja \
+  --cache-type-k q8_0 --cache-type-v q4_0 -ub 256 \
+  --alias local-model --host 127.0.0.1 --port 8080
 ```
 
 ### Qwen 3.6 - 35B
