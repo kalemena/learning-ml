@@ -1,33 +1,12 @@
 = AI - Images
 
-== Stable Diffusion
+:leveloffset: +1
 
-.Online
-* link:https://www.mage.space/[Mage Space]
-* link:https://dezgo.com/[Dezgo]
+include::readme-links.adoc[]
 
-.Prompts Examples
-* link:https://lexica.art/[Lexica Art]
-* link:https://arthub.ai/community[Arthub AI]
-* link:https://stablediffusion.fr/prompts[Other prompts]
-* link:https://prompthero.com/[PromptHero]
+:leveloffset: -1
 
-.Guide
-* link:https://stable-diffusion-art.com/[Stable Diffusion Art - Guides]
-* link:https://stable-diffusion-art.com/beginners-guide/[Beginner's guide - What is this?]
-* link:https://stable-diffusion-art.com/models/[Beginner's guide - Models]
-* link:https://stable-diffusion-art.com/how-to-use-vae/[Beginner's guide - VAE]
-* link:https://stable-diffusion-art.com/how-to-use-negative-prompts/[Beginner's guide - Negative Prompts]
-* link:https://stable-diffusion-art.com/fine-tune-your-ai-images-with-these-simple-prompting-techniques[Prompts - Fine tune]
-
-.Books
-* link:https://cdn.openart.ai/assets/Stable%20Diffusion%20Prompt%20Book%20From%20OpenArt%2011-13.pdf[Stable Diffusion Prompts]
-
-.Comparators
-* link:https://www.the-ai-art.com/[The AI Art]
-* link:https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference[MidJourney Styles]
-
-=== Models
+== Models
 
 .Common - link:https://huggingface.co/runwayml/stable-diffusion-v1-5[Stable Diffusion v1.5] (v1-5-pruned-emaonly.safetensors)
 
