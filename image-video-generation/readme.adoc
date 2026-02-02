@@ -4,6 +4,8 @@
 
 include::readme-links.adoc[]
 
+include::readme-prompts.adoc[]
+
 :leveloffset: -1
 
 == Models

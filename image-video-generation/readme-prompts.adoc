@@ -1,0 +1,119 @@
+= Prompts
+
+== Fantasy & sci-fi
+
+*Cyberpunk street market at night* — neon, rain, wet reflections, flying cars, Blade Runner / Syd Mead atmosphere. Seed `3087755362` · `5472×3072` (16:9)
+
+image::images/cyberpunk-market.jpg[alt="Cyberpunk street market at night",width=600]
+
+[source,bash]
+----
+sd \
+  -p "A neon-lit street market in a rain-soaked futuristic city at night, vendors under glowing signs and holographic advertisements, a dense crowd carrying transparent umbrellas, flying cars sliding between towering apartment blocks above, neon reflections smearing across wet asphalt and puddles, moody teal and magenta atmosphere inspired by Blade Runner and Syd Mead, cinematic wide shot from low street level, 35mm anamorphic lens, atmospheric haze, sharp foreground detail, richly textured." \
+  -W 5472 -H 3072 -s 3087755362 -o cyberpunk-market.png -v
+----
+
+*Dutch Golden Age painting of a baker robot kneading* — historical medium, unexpected subject. Seed `94255335` · `4736×3552` (4:3)
+
+image::images/baker-robot.jpg[alt="Dutch Golden Age painting of a baker robot kneading",width=600]
+
+[source,bash]
+----
+sd \
+  -p "An old-fashioned Dutch bakery interior rendered as a Dutch Golden Age oil painting, a weathered brass and enamel kitchen robot kneading dough on a floured oak table, warm candlelight and a shaft of window light falling across the dough and copper pans, shelves of bread and ceramic jars receding into shadow, painterly chiaroscuro in the manner of Rembrandt and Vermeer, faint canvas grain and crackled varnish, medium close-up at eye level, muted ochre and umber palette, meticulous detail." \
+  -W 4736 -H 3552 -s 94255335 -o baker-robot.png -v
+----
+
+*Storm on a gas giant from a balloon, Industrial Revolution* — impressionist painting, dramatic scale. Seed `10328016` · `5472×3072` (16:9)
+
+image::images/gas-giant-balloon.jpg[alt="Storm on a gas giant from a balloon, Industrial Revolution",width=600]
+
+[source,bash]
+----
+sd \
+  -p "A brass and canvas observation balloon drifting above the swirling cloud bands of a colossal gas giant, Victorian aeronauts in wool coats and goggles leaning over the wicker gondola to watch an enormous storm spiral below, amber sunlight grazing the cloud tops, painted as an impressionist oil with loose visible brushstrokes and luminous colour, wide aerial composition, dramatic sense of scale, atmospheric and dreamlike, finely textured impasto." \
+  -W 5472 -H 3072 -s 10328016 -o gas-giant-balloon.png -v
+----
+
+== Architecture & interiors
+
+*Art Nouveau staircase* — wrought iron, stained glass, warm light, architectural photography. Seed `127713307` · `3552×4736` (3:4)
+
+image::images/art-nouveau-staircase.jpg[alt="Art Nouveau staircase",width=600]
+
+[source,bash]
+----
+sd \
+  -p "An Art Nouveau staircase inside a grand Brussels townhouse, sinuous wrought-iron railings, a stained-glass skylight casting coloured pools of light onto white marble steps, leafy green plants along the landing, warm brass wall lamps, architectural photography with straight vertical lines, eye-level perspective looking up, soft daylight mixed with tungsten glow, polished stone and hand-worked metal textures, balanced composition, ultra-detailed." \
+  -W 3552 -H 4736 -s 127713307 -o art-nouveau-staircase.png -v
+----
+
+*Cozy bookshop cafe on a rainy evening* — warm lamps, raindrops, steam, Makoto Shinkai illustration. Seed `472001383` · `4736×3552` (4:3)
+
+image::images/bookshop-cafe.jpg[alt="Cozy bookshop cafe on a rainy evening",width=600]
+
+[source,bash]
+----
+sd \
+  -p "A cozy bookshop cafe on a rainy evening, floor-to-ceiling wooden shelves packed with books, warm brass lamps, large rain-streaked windows, worn leather armchairs, steam curling from coffee cups on small round tables, a cat asleep beside the radiator, cinematic detailed illustration in the style of Makoto Shinkai, warm amber interior light against cool blue rain outside, medium wide interior shot, intimate mood, finely rendered textures." \
+  -W 4736 -H 3552 -s 472001383 -o bookshop-cafe.png -v
+----
+
+== Characters & everyday oddities
+
+*Portrait of an old fisherman* — the site's "anatomy of a good prompt" expanded into prose. Seed `808196421` · `3552×4736` (3:4)
+
+image::images/old-fisherman.jpg[alt="Portrait of an old fisherman",width=600]
+
+[source,bash]
+----
+sd \
+  -p "Portrait of an old fisherman, deeply weathered face and silver beard, thick wool sweater and salt-stained oilskin coat, oil painting by Rembrandt, warm candlelight from the side against a dark background, close-up at 85mm, visible brushwork and fine canvas texture, quiet dignity, rich umber and gold palette, highly detailed, sharp focus on the eyes." \
+  -W 3552 -H 4736 -s 808196421 -o old-fisherman.png -v
+----
+
+*A robot and a cat at a bus stop, in autumn browns* — restrained colour palette, documentary framing. Seed `58547398` · `4096×4096` (1:1)
+
+image::images/robot-cat-bus-stop.jpg[alt="A robot and a cat at a bus stop, in autumn browns",width=600]
+
+[source,bash]
+----
+sd \
+  -p "A small weathered delivery robot and a ginger cat sitting side by side at a suburban bus stop on an autumn afternoon, fallen leaves scattered around the bench, a glass timetable shelter behind them, muted palette of autumn browns, ochre and russet, soft late-afternoon overcast light, quiet melancholy, documentary street photography feel, 50mm lens at eye level, shallow depth of field, fine film grain, sharp subject detail." \
+  -W 4096 -H 4096 -s 58547398 -o robot-cat-bus-stop.png -v
+----
+
+== Medium & era mashups
+
+*Vanitas painting of the Iron Giant with a lantern, 1980s* — candlelight from the left, gold leaf, exact text exclusion. Seed `23990932` · `5472×3072` (16:9)
+
+image::images/iron-giant-vanitas.jpg[alt="Vanitas painting of the Iron Giant with a lantern, 1980s",width=600]
+
+[source,bash]
+----
+sd \
+  -p "The Iron Giant holding a glowing brass lantern in a 1980s suburban backyard, rendered as a Dutch vanitas oil painting, lit by candlelight from the left with long warm shadows, gold leaf accents and a palette of ochre and teal, the giant in the foreground with a busy background of wilted flowers, old clocks and a cassette tape, natural proportions, relaxed hands with five fingers each, the face in focus, no lettering and no watermark anywhere." \
+  -W 5472 -H 3072 -s 23990932 -o iron-giant-vanitas.png -v
+----
+
+*Comic book panel on a train, with signage text* — misregistered colours, exact lettering. Seed `30375645` · `5472×3072` (16:9)
+
+image::images/train-comic-panel.jpg[alt="Comic book panel on a train, with signage text",width=600]
+
+[source,bash]
+----
+sd \
+  -p "The image is a comic book panel of a young android in a white uniform seated on a night train, lit by storm light from the left with long warm shadows, wide shot of the subject, slightly misregistered colours and halftone print texture, the whole scene feels melancholic, a shop sign above the carriage door reads 'WISH YOU WERE HERE' in art deco letters with no other text anywhere in the image, natural proportions, relaxed hands with five fingers each, the face in focus." \
+  -W 5472 -H 3072 -s 30375645 -o train-comic-panel.png -v
+----
+
+*Kraken at a fair, tintype* — 19th-century photographic medium, mysterious atmosphere. Seed `38138497` · `4736×3552` (4:3)
+
+image::images/kraken-tintype.jpg[alt="Kraken at a fair, tintype",width=600]
+
+[source,bash]
+----
+sd \
+  -p "A mysterious 19th-century tintype photograph of a giant tentacled sea creature at a travelling fair, weathered silver-plate sheen and faded sepia tones, striped tent canvas and onlookers in Victorian dress keeping a cautious distance, diffuse overcast light, slightly tilted plate, medium wide shot, scratched edges and period-accurate soft focus, uncanny and quiet atmosphere." \
+  -W 4736 -H 3552 -s 38138497 -o kraken-tintype.png -v
+----
